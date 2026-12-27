@@ -1,0 +1,109 @@
+{
+ "model": "resnet18",
+ "final_level": 1,
+ "n_test": 1200,
+ "before": {
+  "tag": "Before (feature extraction)",
+  "Accuracy": 0.9466666666666667,
+  "Precision (macro)": 0.9471823234525354,
+  "Recall (macro)": 0.9466666666666667,
+  "F1 (macro)": 0.946492699155303,
+  "Precision (weighted)": 0.9471823234525353,
+  "Recall (weighted)": 0.9466666666666667,
+  "F1 (weighted)": 0.9464926991553032,
+  "Training time (s)": 517.1925845146179,
+  "Training time (s/epoch)": 51.71925845146179,
+  "Inference, batch 1 (ms/img)": 2.9069575208357414,
+  "Throughput, batch 64 (img/s)": 1036.738181640946,
+  "Trainable params": 5130,
+  "Total params": 11181642
+ },
+ "after": {
+  "tag": "After (fine-tuned)",
+  "Accuracy": 0.9591666666666666,
+  "Precision (macro)": 0.9595209820975397,
+  "Recall (macro)": 0.9591666666666665,
+  "F1 (macro)": 0.9592237531441207,
+  "Precision (weighted)": 0.9595209820975398,
+  "Recall (weighted)": 0.9591666666666666,
+  "F1 (weighted)": 0.9592237531441206,
+  "Training time (s)": 247.88185667991638,
+  "Training time (s/epoch)": 41.31364277998606,
+  "Inference, batch 1 (ms/img)": 3.217226496664504,
+  "Throughput, batch 64 (img/s)": 1076.9801318779744,
+  "Trainable params": 8398858,
+  "Total params": 11181642
+ },
+ "val_f1_before": 0.9533065427132238,
+ "val_f1_level1": 0.9615874894302261,
+ "val_f1_level2": 0.9607423021721676,
+ "epochs_run": [
+  6,
+  6
+ ],
+ "seconds": [
+  247.88185667991638,
+  264.27848625183105
+ ],
+ "final_epoch": {
+  "train_acc": 0.9901785714285715,
+  "val_acc": 0.9616666666666667,
+  "train_loss": 0.0335559179813468,
+  "val_loss": 0.10560160321493943
+ },
+ "recall_before": [
+  0.9667,
+  0.9667,
+  0.9833,
+  0.8333,
+  0.9667,
+  0.9417,
+  0.9167,
+  0.9583,
+  0.975,
+  0.9583
+ ],
+ "recall_after": [
+  0.975,
+  0.975,
+  0.9917,
+  0.9083,
+  0.9333,
+  0.95,
+  0.9417,
+  0.9667,
+  0.975,
+  0.975
+ ],
+ "class_names": [
+  "airplane",
+  "bird",
+  "car",
+  "cat",
+  "deer",
+  "dog",
+  "horse",
+  "monkey",
+  "ship",
+  "truck"
+ ],
+ "top_confusion": [
+  "cat",
+  "dog",
+  5
+ ],
+ "gradcam": {
+  "focus_area": [
+   0.2784237151892007,
+   0.2908592919589711
+  ],
+  "centre_share": [
+   0.4043857303261757,
+   0.4152041319385171
+  ],
+  "conf_on_errors": [
+   0.6439755205065012,
+   0.6940400417970152
+  ]
+ }
+}
